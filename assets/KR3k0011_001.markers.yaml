@@ -79,7 +79,6 @@ markers:
   - {type: 'tls:seg', offset: 65, content: '', id: KR3k0011_CHANT_001-1a.14}
   - {type: punctuation, offset: 72, content: 、, id: KR3k0011_CHANT_001-bkkpn14}
   - {type: punctuation, offset: 75, content: 《, id: KR3k0011_CHANT_001-bkkpn15}
-  - {type: substitution, offset: 76, original: 衿, replacement: 襟, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3264}}
   - {type: punctuation, offset: 78, content: 》, id: KR3k0011_CHANT_001-bkkpn16}
   - {type: punctuation, offset: 78, content: ，, id: KR3k0011_CHANT_001-bkkpn17}
   - {type: 'tls:seg', offset: 78, content: '', id: KR3k0011_CHANT_001-1a.15}
@@ -91,14 +90,12 @@ markers:
   - {type: 'tls:seg', offset: 92, content: '', id: KR3k0011_CHANT_001-1a.18}
   - {type: punctuation, offset: 102, content: ，, id: KR3k0011_CHANT_001-bkkpn21}
   - {type: 'tls:seg', offset: 102, content: '', id: KR3k0011_CHANT_001-1a.19}
-  - {type: substitution, offset: 102, original: 莅, replacement: 蒞, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4531}}
   - {type: punctuation, offset: 106, content: ，, id: KR3k0011_CHANT_001-bkkpn22}
   - {type: 'tls:seg', offset: 106, content: '', id: KR3k0011_CHANT_001-1a.20}
   - {type: punctuation, offset: 110, content: 。, id: KR3k0011_CHANT_001-bkkpn23}
   - {type: 'tls:seg', offset: 110, content: '', id: KR3k0011_CHANT_001-1a.21}
   - {type: variant, offset: 112, length: 85, content: 裒集群書曉析涵泳以為退食之娛因以所藏事類賦善本俾鏤版以備士夫章句檢討之益且俾惇德著其述作之始於右惇德切觀四聲之作起於齊梁而盛於隋唐今遂以為取士之階其協辭比事法度纖密足以抑, WYG: 去人遠斗去人近北}
   - {type: variant, offset: 112, length: 85, content: 裒集群書曉析涵泳以為退食之娛因以所藏事類賦善本俾鏤版以備士夫章句檢討之益且俾惇德著其述作之始於右惇德切觀四聲之作起於齊梁而盛於隋唐今遂以為取士之階其協辭比事法度纖密足以抑, krp: 去人遠斗去人近北}
-  - {type: substitution, offset: 114, original: 群, replacement: 群, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4365}}
   - {type: punctuation, offset: 116, content: ，, id: KR3k0011_CHANT_001-bkkpn24}
   - {type: 'tls:seg', offset: 116, content: '', id: KR3k0011_CHANT_001-1a.22}
   - {type: punctuation, offset: 120, content: ，, id: KR3k0011_CHANT_001-bkkpn25}
@@ -174,7 +171,6 @@ markers:
   - {type: punctuation, offset: 299, content: 》, id: KR3k0011_CHANT_001-bkkpn49}
   - {type: punctuation, offset: 301, content: ，, id: KR3k0011_CHANT_001-bkkpn50}
   - {type: 'tls:seg', offset: 301, content: '', id: KR3k0011_CHANT_001-2a.7}
-  - {type: substitution, offset: 304, original: 累, replacement: 纍, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4527}}
   - {type: punctuation, offset: 305, content: ，, id: KR3k0011_CHANT_001-bkkpn51}
   - {type: 'tls:seg', offset: 305, content: '', id: KR3k0011_CHANT_001-2a.8}
   - {type: punctuation, offset: 309, content: ，, id: KR3k0011_CHANT_001-bkkpn52}
@@ -345,7 +341,6 @@ markers:
   - {type: 'tls:seg', offset: 528, content: '', id: KR3k0011_CHANT_001-2a.51}
   - {type: punctuation, offset: 534, content: ，, id: KR3k0011_CHANT_001-bkkpn115}
   - {type: 'tls:seg', offset: 534, content: '', id: KR3k0011_CHANT_001-2a.52}
-  - {type: substitution, offset: 535, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: punctuation, offset: 538, content: ，, id: KR3k0011_CHANT_001-bkkpn116}
   - {type: 'tls:seg', offset: 538, content: '', id: KR3k0011_CHANT_001-2a.53}
   - {type: punctuation, offset: 542, content: 。, id: KR3k0011_CHANT_001-bkkpn117}
@@ -364,4 +359,4 @@ markers:
   - {type: xml-element, offset: 572, content: '', id: KR3k0011_CHANT_001-bkkxmlele10}
   body: []
   back: []
-hash: sha256:be24ee6ee30459fa461e529e8d5d78ce0a5a532f88e1526d3c7c0a59540c5da5
+hash: sha256:91d1f517afd19861a386683157258d71332bc675265d55cfc357fa424aa7b762
