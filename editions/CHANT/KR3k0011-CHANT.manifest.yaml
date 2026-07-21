@@ -19,7 +19,7 @@ metadata:
     short: CHANT
 assets:
   parts:
-  - {seq: 1, filename: KR3k0011_001-CHANT.yaml, hash: 'sha256:250021e7e70202c4046e60ed76c3066bc6a9c9836ec67f19312db2622c83c701'}
+  - {seq: 1, filename: KR3k0011_001-CHANT.yaml, hash: 'sha256:6e6da2a66f93c5e8b7d8e787601190961cc816501e12f247170cf7d3f10ac85d'}
   - {seq: 2, filename: KR3k0011_002-CHANT.yaml, hash: 'sha256:d5c53ae629db1e607a1ede308b61a9caa76031d4b5728b4c86e53bfa60731f08'}
   - {seq: 3, filename: KR3k0011_003-CHANT.yaml, hash: 'sha256:bc866ea878390658d446818536e26e693b7562954752d27704feecfa95b5ea75'}
   - {seq: 4, filename: KR3k0011_004-CHANT.yaml, hash: 'sha256:51e9ab7603c2e3fb048dbb38f80ee9a55de03f12e395439ec9dba5ba05c4c871'}
@@ -51,7 +51,7 @@ assets:
   - {seq: 30, filename: KR3k0011_030-CHANT.yaml, hash: 'sha256:a083f6e93c3446441e088bc6f83d7578be5ae744a5b6e544d3364888aeb464b6'}
   - {seq: 31, filename: KR3k0011_031-CHANT.yaml, hash: 'sha256:7d6e86239cae63494668c4f8eab3bebfdc33a723f006ba708ee692cb3a1c4079'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3k0011_001-CHANT.markers.yaml, hash: 'sha256:31af5622b11dc5dfd4a8b9e68f09be72066a8f27ddbb72337eefde99dadc7529'}
+  - {seq: 1, role: markers, filename: assets/KR3k0011_001-CHANT.markers.yaml, hash: 'sha256:8165d0842ab8933ee00fe84e1a63cfc27e73d20d8146d5aa321ab0597d38e95b'}
   - {seq: 2, role: markers, filename: assets/KR3k0011_002-CHANT.markers.yaml, hash: 'sha256:435af55f758560d1c40b024a1d383a12581950fe51293bc54abc44d495784650'}
   - {seq: 3, role: markers, filename: assets/KR3k0011_003-CHANT.markers.yaml, hash: 'sha256:4796c0bb52301c89ee3dc6ab82d40638d90d0b7c476be3f78a70759602e0273f'}
   - {seq: 4, role: markers, filename: assets/KR3k0011_004-CHANT.markers.yaml, hash: 'sha256:839f17c76c2a5ac3087d217cef77d415e053c086c929ceb924b1c7f00a4fcdb3'}
@@ -87,7 +87,7 @@ table_of_contents:
     seq: 1
     marker_id: KR3k0011_CHANT_001-1a.1-h
     span:
-    - front
+    - body
     - 0
     - 572
   label: 事類賦序
@@ -393,4 +393,4 @@ table_of_contents:
   label: 蟲部
   type: section
   level: 1
-hash: sha256:181e3f4998afd260b31cc507f4beff923390cf84011063f5620298b25f6d8005
+hash: sha256:6714b4dfdc5afa129fa69e54dfad289593033f38545307df1ddb505a22fc92fb

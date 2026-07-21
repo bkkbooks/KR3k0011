@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR3k0011/bkk/v1/markers/1
 seq: 1
 markers:
-  front:
+  body:
   - {type: variant, offset: 0, length: 0, content: '', WYG: 欽定四庫全書}
   - {type: page-break, offset: 0, content: '', id: KR3k0011_WYG_001-1a, image: WYG0892/WYG0892-0805a.png}
   - {type: variant, offset: 0, length: 0, content: '', krp: 欽定四庫全書}
@@ -363,6 +363,5 @@ markers:
   - {type: 'tls:seg', offset: 568, content: '', id: KR3k0011_CHANT_001-2a.59}
   - {type: punctuation, offset: 572, content: 。, id: KR3k0011_CHANT_001-bkkpn123}
   - {type: xml-element, offset: 572, content: '', id: KR3k0011_CHANT_001-bkkxmlele10}
-  body: []
   back: []
-hash: sha256:c2c55c9c22a0f6a81417949adf6074d3a0455fd0969068dcd18f1fddd02c0f79
+hash: sha256:a68938937b837ed6f3cdc7e9c646b7c46be73a4c2b2849e4a955def23b99e069
